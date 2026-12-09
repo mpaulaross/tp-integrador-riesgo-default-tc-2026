@@ -1,0 +1,54 @@
+flavors:
+  python_function:
+    code: code
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict_proba
+    python_version: 3.13.18
+  sklearn:
+    code: code
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+metadata:
+  clase_positiva: 1
+  fecha_empaquetado: '2026-12-08'
+  umbral: 0.293468713760376
+  version: 1.0.0
+mlflow_version: 3.18.0
+model_id: null
+model_size_bytes: 1293474
+model_uuid: f0904f3228fc4d6d959daf95de663c13
+prompts: null
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "LIMIT_BAL", "required": true}, {"type": "double",
+    "name": "AGE", "required": true}, {"type": "double", "name": "BILL_AMT1", "required":
+    true}, {"type": "double", "name": "BILL_AMT2", "required": true}, {"type": "double",
+    "name": "BILL_AMT3", "required": true}, {"type": "double", "name": "BILL_AMT4",
+    "required": true}, {"type": "double", "name": "BILL_AMT5", "required": true},
+    {"type": "double", "name": "BILL_AMT6", "required": true}, {"type": "double",
+    "name": "PAY_AMT1", "required": true}, {"type": "double", "name": "PAY_AMT2",
+    "required": true}, {"type": "double", "name": "PAY_AMT3", "required": true}, {"type":
+    "double", "name": "PAY_AMT4", "required": true}, {"type": "double", "name": "PAY_AMT5",
+    "required": true}, {"type": "double", "name": "PAY_AMT6", "required": true}, {"type":
+    "double", "name": "SEX", "required": true}, {"type": "double", "name": "EDUCATION",
+    "required": true}, {"type": "double", "name": "MARRIAGE", "required": true}, {"type":
+    "double", "name": "PAY_0", "required": true}, {"type": "double", "name": "PAY_2",
+    "required": true}, {"type": "double", "name": "PAY_3", "required": true}, {"type":
+    "double", "name": "PAY_4", "required": true}, {"type": "double", "name": "PAY_5",
+    "required": true}, {"type": "double", "name": "PAY_6", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    2]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-08 04:21:36.515428'
